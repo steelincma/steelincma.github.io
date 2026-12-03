@@ -1,0 +1,1598 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>农村大棚表演_农村大棚演出记录与观察_乡村舞台影像平台</title>
+<meta name="description" content="乡野映画官方网站，专注农村大棚表演的原创影像记录平台，用高清镜头呈现乡村舞台的真实面貌，汇聚创作者与企业共建乡村内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6b4a'/%3E%3Cpath d='M14 44 L32 18 L50 44 Z' fill='%23c9e6b8'/%3E%3Ccircle cx='32' cy='38' r='5' fill='%231f6b4a'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --green:#1f6b4a;
+    --green-deep:#123c2b;
+    --green-soft:#e6f1e9;
+    --earth:#8a6a45;
+    --earth-soft:#f3ece1;
+    --amber:#c8862e;
+    --ink:#1c2420;
+    --ink-soft:#4d5a53;
+    --line:#d7e0d9;
+    --paper:#fbfdfb;
+    --radius:14px;
+    --radius-sm:9px;
+    --shadow:0 8px 26px rgba(18,60,43,.10);
+    --shadow-sm:0 3px 12px rgba(18,60,43,.07);
+    --sticky:118px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;cursor:pointer;}
+  h1,h2,h3,h4{margin:0;line-height:1.32;letter-spacing:.2px;}
+  p{margin:0 0 .8em;}
+  section{scroll-margin-top:var(--sticky);}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12.5px;letter-spacing:2px;font-weight:600;
+    color:var(--green);text-transform:uppercase;margin-bottom:10px;
+  }
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--green);display:inline-block;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    border-radius:999px;border:1px solid transparent;
+    padding:11px 22px;font-size:14.5px;font-weight:600;
+    transition:.22s ease;white-space:nowrap;
+  }
+  .btn-primary{background:var(--green);color:#fff;}
+  .btn-primary:hover{background:var(--green-deep);transform:translateY(-2px);}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--green-deep);}
+  .btn-ghost:hover{border-color:var(--green);background:var(--green-soft);transform:translateY(-2px);}
+  .btn-sm{padding:7px 14px;font-size:13px;}
+
+  /* ===== 公告条 + 页头 吸顶 ===== */
+  .top-shell{
+    position:sticky;top:0;z-index:80;
+    background:rgba(251,253,251,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .notice{
+    background:linear-gradient(90deg,var(--green-deep),var(--green));
+    color:#eef7ef;font-size:13px;line-height:1.5;
+  }
+  .notice-in{
+    width:min(1160px,92vw);margin:0 auto;
+    display:flex;align-items:center;gap:12px;padding:8px 0;
+    overflow:hidden;
+  }
+  .notice-tag{
+    flex:none;background:var(--amber);color:#231a08;font-weight:700;
+    font-size:11.5px;letter-spacing:1px;padding:2px 9px;border-radius:5px;
+  }
+  .notice-track{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .notice-track b{color:#fff;font-weight:600;}
+  .notice-more{flex:none;font-size:12.5px;color:#d6ead9;border-bottom:1px dashed #d6ead9;}
+
+  header.site-head{padding:12px 0;}
+  .head-in{display:flex;align-items:center;gap:20px;}
+  .brand{display:flex;align-items:center;gap:11px;flex:none;}
+  .brand-mark{width:42px;height:42px;flex:none;}
+  .brand-txt strong{display:block;font-size:17.5px;letter-spacing:1px;}
+  .brand-txt span{display:block;font-size:11px;color:var(--ink-soft);letter-spacing:2.5px;}
+  nav.main-nav{margin-left:auto;}
+  .nav-list{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0;}
+  .nav-list a{
+    display:block;padding:8px 13px;border-radius:8px;
+    font-size:14.5px;color:var(--ink-soft);font-weight:500;transition:.2s;
+  }
+  .nav-list a:hover{background:var(--green-soft);color:var(--green-deep);}
+  .head-tools{display:flex;align-items:center;gap:10px;flex:none;}
+  .search-box{position:relative;}
+  .search-box input{
+    width:186px;padding:9px 34px 9px 14px;border-radius:999px;
+    border:1px solid var(--line);background:#fff;font-size:13.5px;color:var(--ink);
+    outline:none;transition:.22s;
+  }
+  .search-box input:focus{border-color:var(--green);width:214px;box-shadow:0 0 0 3px var(--green-soft);}
+  .search-box .ico{
+    position:absolute;right:12px;top:50%;transform:translateY(-50%);
+    font-size:13px;color:var(--ink-soft);pointer-events:none;
+  }
+  .search-feedback{
+    position:absolute;top:calc(100% + 8px);right:0;width:260px;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+    box-shadow:var(--shadow);padding:10px;font-size:13px;color:var(--ink-soft);
+    display:none;z-index:90;
+  }
+  .search-feedback.on{display:block;}
+  .search-feedback strong{color:var(--green-deep);}
+  .burger{
+    display:none;width:42px;height:42px;border:1px solid var(--line);
+    border-radius:10px;background:#fff;align-items:center;justify-content:center;
+  }
+  .burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative;}
+  .burger span::before,.burger span::after{
+    content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);
+  }
+  .burger span::before{top:-6px;}
+  .burger span::after{top:6px;}
+
+  .mobile-nav{display:none;border-top:1px solid var(--line);background:#fff;}
+  .mobile-nav.on{display:block;}
+  .mobile-nav ul{list-style:none;margin:0;padding:10px 0;width:min(1160px,92vw);margin:0 auto;}
+  .mobile-nav a{display:block;padding:11px 4px;font-size:15px;border-bottom:1px dashed var(--line);}
+
+  /* ===== 首屏：左文右侧大图与数据条 ===== */
+  .hero{padding:52px 0 30px;position:relative;overflow:hidden;}
+  .hero::after{
+    content:"";position:absolute;right:-140px;top:-120px;width:460px;height:460px;
+    background:radial-gradient(circle,var(--green-soft),transparent 68%);z-index:0;
+  }
+  .hero-grid{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+    gap:44px;align-items:center;
+  }
+  .hero h1{font-size:clamp(30px,3.9vw,50px);letter-spacing:1px;}
+  .hero h1 em{font-style:normal;color:var(--green);position:relative;}
+  .hero h1 em::after{
+    content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;
+    background:rgba(200,134,46,.26);border-radius:4px;z-index:-1;
+  }
+  .hero-lead{margin-top:16px;font-size:16px;color:var(--ink-soft);max-width:32em;}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px;}
+  .badge{
+    font-size:12.5px;padding:4px 12px;border-radius:999px;font-weight:600;
+    background:var(--green-soft);color:var(--green-deep);border:1px solid #cfe4d6;
+  }
+  .badge.earth{background:var(--earth-soft);color:#6b4f2f;border-color:#e2d2ba;}
+  .hero-intro{font-size:15px;color:var(--ink-soft);margin-top:14px;max-width:34em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+    margin-top:28px;padding-top:22px;border-top:1px dashed var(--line);
+  }
+  .stat b{display:block;font-size:24px;color:var(--green-deep);letter-spacing:.5px;}
+  .stat span{font-size:12.5px;color:var(--ink-soft);}
+  .hero-visual{position:relative;}
+  .hero-figure{
+    border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid #cfe0d5;aspect-ratio:4/3.1;background:#0f2a1d;
+  }
+  .hero-figure svg{width:100%;height:100%;}
+  .hero-float{
+    position:absolute;left:-18px;bottom:-18px;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:12px 16px;box-shadow:var(--shadow-sm);
+    display:flex;align-items:center;gap:12px;max-width:270px;
+  }
+  .hero-float .dot{width:10px;height:10px;border-radius:50%;background:var(--amber);flex:none;
+    box-shadow:0 0 0 4px rgba(200,134,46,.18);}
+  .hero-float p{margin:0;font-size:12.5px;color:var(--ink-soft);line-height:1.5;}
+  .hero-float b{color:var(--green-deep);}
+
+  /* ===== 通用 section ===== */
+  .sec{padding:56px 0;}
+  .sec.alt{background:linear-gradient(180deg,#f4f9f5,#fbfdfb);}
+  .sec.earth{background:var(--earth-soft);}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:26px;flex-wrap:wrap;}
+  .sec-head h2{font-size:clamp(22px,2.6vw,31px);letter-spacing:.6px;}
+  .sec-head p{color:var(--ink-soft);font-size:14.5px;margin:8px 0 0;max-width:46em;}
+
+  /* 焦点内容 */
+  .focus-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:26px;}
+  .focus-main{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow-sm);transition:.26s;
+  }
+  .focus-main:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .focus-main .cover{aspect-ratio:16/9;background:#0f2a1d;overflow:hidden;}
+  .focus-main .cover svg{width:100%;height:100%;}
+  .focus-body{padding:20px 22px 22px;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px;}
+  .tag{
+    font-size:11.5px;padding:2px 10px;border-radius:999px;
+    background:var(--green-soft);color:var(--green-deep);font-weight:600;
+  }
+  .tag.amber{background:#fbeed6;color:#8a5a12;}
+  .tag.grey{background:#eef1ef;color:#4d5a53;}
+  .focus-body h3{font-size:20px;margin-bottom:8px;}
+  .focus-body p{font-size:14px;color:var(--ink-soft);}
+  .meta-row{
+    display:flex;flex-wrap:wrap;align-items:center;gap:14px;
+    font-size:12.5px;color:var(--ink-soft);margin-top:14px;
+  }
+  .meta-row .author{color:var(--green-deep);font-weight:600;}
+  .act-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+  .act{
+    display:inline-flex;align-items:center;gap:6px;
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:6px 13px;font-size:12.5px;color:var(--ink-soft);transition:.2s;
+  }
+  .act:hover{border-color:var(--green);color:var(--green-deep);background:var(--green-soft);}
+  .act.on{border-color:var(--amber);color:#8a5a12;background:#fbeed6;}
+
+  .focus-side{display:grid;gap:16px;align-content:start;}
+  .side-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:16px 18px;display:flex;gap:14px;transition:.22s;
+  }
+  .side-item:hover{border-color:var(--green);transform:translateX(4px);}
+  .side-num{
+    font-size:22px;font-weight:700;color:#c9dcd0;flex:none;line-height:1;
+    font-family:Georgia,serif;
+  }
+  .side-item h4{font-size:15px;margin-bottom:5px;}
+  .side-item p{font-size:12.8px;color:var(--ink-soft);margin:0;}
+
+  /* 视频文字列表 */
+  .vlist{display:grid;gap:14px;}
+  .vitem{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;
+    gap:16px;align-items:center;transition:.22s;
+  }
+  .vitem:hover{border-color:#b9d5c3;box-shadow:var(--shadow-sm);transform:translateY(-2px);}
+  .vitem h4{font-size:16.5px;margin-bottom:6px;}
+  .vitem .desc{font-size:13.5px;color:var(--ink-soft);margin:0 0 9px;}
+  .vmeta{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--ink-soft);}
+  .vmeta b{color:var(--green-deep);font-weight:600;}
+
+  /* 专题 */
+  .topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;}
+  .topic{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;display:flex;flex-direction:column;transition:.24s;
+  }
+  .topic:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .topic-state{
+    font-size:11.5px;font-weight:700;letter-spacing:1px;padding:3px 10px;
+    border-radius:999px;align-self:flex-start;margin-bottom:12px;
+  }
+  .state-live{background:#d9f0e0;color:#146b3d;}
+  .state-soon{background:#fbeed6;color:#8a5a12;}
+  .topic h3{font-size:18px;margin-bottom:8px;}
+  .topic p{font-size:13.5px;color:var(--ink-soft);}
+  .topic ul{list-style:none;margin:12px 0 0;padding:0;border-top:1px dashed var(--line);}
+  .topic li{
+    font-size:13px;padding:9px 0 9px 18px;position:relative;
+    border-bottom:1px dashed #edf2ee;color:var(--ink-soft);
+  }
+  .topic li:last-child{border-bottom:none;}
+  .topic li::before{
+    content:"";position:absolute;left:2px;top:16px;width:6px;height:6px;
+    border-radius:50%;background:var(--green);
+  }
+
+  /* 创作者 */
+  .auth-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+  .auth-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;text-align:left;transition:.24s;
+  }
+  .auth-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+  .auth-top{display:flex;align-items:center;gap:13px;margin-bottom:12px;}
+  .avatar{
+    width:52px;height:52px;border-radius:50%;flex:none;overflow:hidden;
+    display:flex;align-items:center;justify-content:center;
+    font-size:19px;font-weight:700;color:#fff;letter-spacing:0;
+  }
+  .auth-top h3{font-size:16.5px;}
+  .auth-top span{font-size:12px;color:var(--ink-soft);}
+  .auth-field{
+    display:inline-block;font-size:11.5px;padding:2px 10px;border-radius:5px;
+    background:var(--earth-soft);color:#6b4f2f;margin-bottom:10px;font-weight:600;
+  }
+  .auth-card p{font-size:13.2px;color:var(--ink-soft);margin:0 0 10px;}
+  .auth-nums{display:flex;gap:16px;font-size:12px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px;}
+  .auth-nums b{color:var(--green-deep);}
+
+  /* 评论（双列短评） */
+  .cmt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;}
+  .cmt{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--green);
+    border-radius:var(--radius-sm);padding:18px 20px;
+  }
+  .cmt.amber{border-left-color:var(--amber);}
+  .cmt.earth{border-left-color:var(--earth);}
+  .cmt-head{display:flex;align-items:center;gap:9px;margin-bottom:9px;}
+  .cmt-head .mini{
+    width:30px;height:30px;border-radius:50%;font-size:12.5px;color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:700;flex:none;
+  }
+  .cmt-head b{font-size:13.5px;}
+  .cmt-head small{font-size:11.5px;color:#8b978f;}
+  .cmt p{font-size:13.4px;color:var(--ink-soft);margin:0;}
+  .stars{color:var(--amber);font-size:12.5px;letter-spacing:1px;}
+
+  /* 品牌故事 / 深度解析 */
+  .story-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:34px;align-items:start;}
+  .story-figure{
+    border-radius:var(--radius);overflow:hidden;border:1px solid #d8e3da;
+    box-shadow:var(--shadow-sm);aspect-ratio:4/3.4;background:#123c2b;
+  }
+  .story-figure svg{width:100%;height:100%;}
+  .story-txt h3{font-size:19px;margin:22px 0 8px;}
+  .story-txt h3:first-child{margin-top:0;}
+  .story-txt p{font-size:14.2px;color:var(--ink-soft);}
+  .keyword-note{
+    margin-top:24px;padding:16px 18px;border-radius:var(--radius-sm);
+    background:#fff;border:1px solid var(--line);font-size:13px;color:var(--ink-soft);
+  }
+  .keyword-note b{color:var(--green-deep);}
+
+  /* 企业动态 */
+  .news-list{display:grid;gap:12px;}
+  .news-item{
+    display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;
+    padding:15px 0;border-bottom:1px dashed var(--line);align-items:baseline;
+  }
+  .news-item time{font-size:12.5px;color:var(--green);font-weight:700;letter-spacing:.5px;}
+  .news-item h4{font-size:15px;margin-bottom:4px;}
+  .news-item p{font-size:13px;color:var(--ink-soft);margin:0;}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:10px;}
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:0;overflow:hidden;
+  }
+  details.faq summary{
+    cursor:pointer;list-style:none;padding:15px 20px;font-size:14.5px;font-weight:600;
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::after{
+    content:"+";font-weight:400;font-size:20px;color:var(--green);line-height:1;flex:none;
+    transition:.2s;
+  }
+  details.faq[open] summary::after{content:"−";}
+  details.faq[open] summary{background:var(--green-soft);}
+  details.faq .ans{padding:0 20px 16px;font-size:13.5px;color:var(--ink-soft);}
+
+  /* 投稿/联系 */
+  .cta-band{
+    background:linear-gradient(120deg,var(--green-deep),#1f6b4a 70%);
+    color:#eaf5ec;border-radius:20px;padding:38px 34px;
+    display:grid;grid-template-columns:minmax(0,1.3fr) auto;gap:24px;align-items:center;
+  }
+  .cta-band h2{font-size:clamp(20px,2.4vw,28px);color:#fff;}
+  .cta-band p{font-size:14px;color:#cfe6d6;margin:10px 0 0;max-width:44em;}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .btn-light{background:#fff;color:var(--green-deep);}
+  .btn-light:hover{background:#e6f1e9;transform:translateY(-2px);}
+  .btn-outline{background:transparent;border-color:rgba(255,255,255,.5);color:#fff;}
+  .btn-outline:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+
+  /* 页脚 */
+  footer.site-foot{background:#0f2a1d;color:#b9cdc0;padding:48px 0 26px;margin-top:20px;font-size:13.5px;}
+  .foot-grid{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:30px;}
+  .foot-brand{display:flex;align-items:center;gap:11px;margin-bottom:14px;}
+  .foot-brand strong{color:#fff;font-size:16.5px;letter-spacing:1px;}
+  .foot-brand span{display:block;font-size:10.5px;letter-spacing:2.5px;color:#7f9a89;}
+  footer h4{color:#fff;font-size:14px;margin-bottom:13px;letter-spacing:.6px;}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
+  footer a:hover{color:#fff;}
+  .foot-bottom{
+    margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+    font-size:12.5px;color:#8ca697;
+  }
+
+  /* 回到顶部 */
+  #toTop{
+    position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--green);color:#fff;border:none;font-size:17px;
+    box-shadow:var(--shadow);display:none;align-items:center;justify-content:center;z-index:70;
+  }
+  #toTop.on{display:flex;}
+  #toTop:hover{background:var(--green-deep);}
+
+  /* 弹窗 & toast */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(15,42,29,.52);z-index:120;
+    display:none;align-items:center;justify-content:center;padding:20px;
+  }
+  .modal-mask.on{display:flex;}
+  .modal{
+    background:#fff;border-radius:16px;width:min(520px,100%);
+    padding:26px 26px 22px;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+    max-height:86vh;overflow:auto;
+  }
+  .modal h3{font-size:19px;margin-bottom:8px;}
+  .modal p{font-size:13.6px;color:var(--ink-soft);}
+  .modal .close{
+    position:absolute;right:14px;top:12px;width:32px;height:32px;border-radius:50%;
+    border:none;background:#eef2ef;font-size:16px;color:#4d5a53;
+  }
+  .modal .close:hover{background:#dde5df;}
+  .field{margin-top:12px;}
+  .field label{display:block;font-size:12.5px;font-weight:600;margin-bottom:5px;}
+  .field input,.field textarea{
+    width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;
+    font-size:13.5px;font-family:inherit;outline:none;
+  }
+  .field input:focus,.field textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px var(--green-soft);}
+  .share-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px;}
+  #toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:#123c2b;color:#eaf5ec;padding:11px 20px;border-radius:999px;
+    font-size:13.5px;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:.26s;z-index:200;white-space:nowrap;max-width:90vw;
+  }
+  #toast.on{opacity:1;transform:translate(-50%,0);}
+
+  @media (max-width:980px){
+    :root{--sticky:112px;}
+    .hero-grid,.focus-grid,.story-grid{grid-template-columns:minmax(0,1fr);gap:26px;}
+    .foot-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+    .cta-band{grid-template-columns:minmax(0,1fr);}
+    .nav-list{display:none;}
+    .burger{display:flex;}
+    .search-box input{width:150px;}
+    .search-box input:focus{width:170px;}
+    .hero-float{left:auto;right:12px;bottom:-14px;}
+  }
+  @media (max-width:640px){
+    .sec{padding:42px 0;}
+    .vitem{grid-template-columns:minmax(0,1fr);}
+    .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}
+    .stat b{font-size:19px;}
+    .notice-more{display:none;}
+    .head-tools .search-box{display:none;}
+    .foot-grid{grid-template-columns:minmax(0,1fr);}
+    .news-item{grid-template-columns:minmax(0,1fr);gap:4px;}
+    .hero-float{position:static;margin-top:12px;max-width:none;}
+    .cta-band{padding:28px 22px;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== S1 公告条 + 页头（一同吸顶） ===== -->
+<div class="top-shell">
+  <div class="notice">
+    <div class="notice-in">
+      <span class="notice-tag">官方发布</span>
+      <div class="notice-track">
+        <b>12月新增</b>“大棚舞台安全观察”系列第4期上线｜<b>乡村演出记录</b>专题开放投稿通道｜创作者激励计划第3季报名截至12月20日
+      </div>
+      <a class="notice-more" href="#news">查看全部动态</a>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="wrap head-in">
+      <a class="brand" href="#top" aria-label="乡野映画官方网站首页">
+        <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-label="乡野映画品牌标识绿色山形舞台图形">
+          <rect width="64" height="64" rx="14" fill="#1f6b4a"/>
+          <path d="M12 46 L32 16 L52 46 Z" fill="#c9e6b8"/>
+          <circle cx="32" cy="39" r="5.4" fill="#1f6b4a"/>
+          <rect x="12" y="46" width="40" height="4" rx="2" fill="#c8862e"/>
+        </svg>
+        <div class="brand-txt">
+          <strong>乡野映画</strong>
+          <span>COUNTRYSIDE FILM</span>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <ul class="nav-list">
+          <li><a href="#focus">焦点</a></li>
+          <li><a href="#videos">视频</a></li>
+          <li><a href="#topics">专题</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#analyses">观察</a></li>
+          <li><a href="#comments">口碑</a></li>
+          <li><a href="#faq">帮助</a></li>
+        </ul>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索大棚表演、创作者…" aria-label="站内搜索">
+          <span class="ico">🔍</span>
+          <div class="search-feedback" id="searchFeedback" role="status"></div>
+        </div>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li><a href="#focus">焦点内容</a></li>
+        <li><a href="#videos">视频精选</a></li>
+        <li><a href="#topics">专题企划</a></li>
+        <li><a href="#authors">创作者矩阵</a></li>
+        <li><a href="#analyses">关键词解析</a></li>
+        <li><a href="#comments">用户评价</a></li>
+        <li><a href="#news">企业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ===== S2 品牌首屏：左文右侧大图与数据条 ===== -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方网站 · 乡村影像</span>
+        <h1>农村大棚表演：<em>把真实乡村舞台</em>高清记录下来的视频平台</h1>
+        <div class="hero-badges">
+          <span class="badge">企业级内容审核</span>
+          <span class="badge">原创正版授权</span>
+          <span class="badge earth">社区共创</span>
+        </div>
+        <p class="hero-intro">
+          作为深耕乡村影像领域的视频品牌，乡野映画官方网站专注记录农村大棚表演这一独特的民间演出形态。我们不做猎奇剪辑，只做有温度的现场观察：演员、观众、摊贩、幕布与被踩实的泥地，都是内容生态里值得被认真对待的主角。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">观看本期精选</a>
+          <a class="btn btn-ghost" href="#analyses">了解观察方法</a>
+          <button class="btn btn-ghost" data-open="submitModal">创作者投稿</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>2,860+</b><span>原创大棚现场影像</span></div>
+          <div class="stat"><b>148</b><span>登记签约创作者</span></div>
+          <div class="stat"><b>31</b><span>常驻记录的县域</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-figure">
+          <svg viewBox="0 0 640 500" role="img" aria-label="农村大棚表演现场夜景插画：绿色棚布下的舞台、幕布与坐满观众的木板凳">
+            <defs>
+              <linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#0e2b1e"/>
+                <stop offset="1" stop-color="#1d4a33"/>
+              </linearGradient>
+              <linearGradient id="hLight" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f6d79a" stop-opacity=".95"/>
+                <stop offset="1" stop-color="#f6d79a" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="hFloor" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#4a3a26"/>
+                <stop offset="1" stop-color="#2a2117"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="500" fill="url(#hSky)"/>
+            <!-- 大棚骨架 -->
+            <path d="M30 300 Q320 -40 610 300" fill="none" stroke="#2f6b4c" stroke-width="10"/>
+            <path d="M70 302 Q320 20 570 302" fill="none" stroke="#3d7d5b" stroke-width="4" opacity=".8"/>
+            <path d="M120 302 Q320 70 520 302" fill="none" stroke="#3d7d5b" stroke-width="3" opacity=".55"/>
+            <line x1="20" y1="300" x2="620" y2="300" stroke="#89b79a" stroke-width="3" opacity=".6"/>
+            <!-- 棚布条纹 -->
+            <g opacity=".16" fill="#cfe6d6">
+              <rect x="120" y="90" width="26" height="210"/>
+              <rect x="210" y="60" width="26" height="240"/>
+              <rect x="300" y="44" width="26" height="256"/>
+              <rect x="390" y="60" width="26" height="240"/>
+              <rect x="480" y="90" width="26" height="210"/>
+            </g>
+            <!-- 舞台地面 -->
+            <rect x="0" y="392" width="640" height="108" fill="url(#hFloor)"/>
+            <!-- 幕布 -->
+            <rect x="190" y="180" width="260" height="190" rx="6" fill="#8f2f2f"/>
+            <path d="M190 180 L450 180 L450 200 Q320 224 190 200 Z" fill="#b34141"/>
+            <g opacity=".22" fill="#ffffff">
+              <rect x="222" y="200" width="10" height="170"/>
+              <rect x="280" y="200" width="10" height="170"/>
+              <rect x="340" y="200" width="10" height="170"/>
+              <rect x="400" y="200" width="10" height="170"/>
+            </g>
+            <!-- 舞台灯光 -->
+            <path d="M300 200 L180 392 L420 392 Z" fill="url(#hLight)" opacity=".55"/>
+            <rect x="286" y="150" width="34" height="20" rx="4" fill="#f2c46a"/>
+            <circle cx="303" cy="160" r="26" fill="#f6d79a" opacity=".28"/>
+            <!-- 演员剪影 -->
+            <g fill="#16281d">
+              <circle cx="303" cy="300" r="14"/>
+              <path d="M289 316 h28 l8 44 h-44 z"/>
+              <rect x="294" y="360" width="7" height="30"/>
+              <rect x="308" y="360" width="7" height="30"/>
+            </g>
+            <!-- 观众 -->
+            <g fill="#101f16" opacity=".92">
+              <g transform="translate(70,410)">
+                <circle cx="0" cy="0" r="16"/><rect x="-18" y="16" width="36" height="48" rx="12"/>
+              </g>
+              <g transform="translate(140,424)">
+                <circle cx="0" cy="0" r="15"/><rect x="-17" y="15" width="34" height="42" rx="11"/>
+              </g>
+              <g transform="translate(500,420)">
+                <circle cx="0" cy="0" r="16"/><rect x="-18" y="16" width="36" height="46" rx="12"/>
+              </g>
+              <g transform="translate(566,410)">
+                <circle cx="0" cy="0" r="17"/><rect x="-19" y="17" width="38" height="50" rx="13"/>
+              </g>
+            </g>
+            <!-- 木板凳 -->
+            <g fill="#7a5b34">
+              <rect x="30" y="464" width="180" height="10" rx="3"/>
+              <rect x="430" y="464" width="180" height="10" rx="3"/>
+            </g>
+            <g fill="#5e4527">
+              <rect x="46" y="474" width="8" height="26"/>
+              <rect x="186" y="474" width="8" height="26"/>
+              <rect x="446" y="474" width="8" height="26"/>
+              <rect x="586" y="474" width="8" height="26"/>
+            </g>
+            <!-- 右侧挂灯 -->
+            <circle cx="560" cy="150" r="12" fill="#f3cd7c"/>
+            <circle cx="560" cy="150" r="28" fill="#f3cd7c" opacity=".18"/>
+            <line x1="560" y1="100" x2="560" y2="138" stroke="#4d7a5e" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="hero-float">
+          <span class="dot"></span>
+          <p><b>本周现场更新</b><br>豫东 · 冬季大棚演出实录 6 条，均已签署原创授权</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S3 焦点内容：一幅重点大图 + 文字推荐 ===== -->
+  <section class="sec" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">焦点推荐</span>
+          <h2>本期焦点：农村大棚表演里的真实与分寸</h2>
+          <p>由官方网站编辑组与驻地创作者共同筛选，重点看现场秩序、表演品质与观众体验，而不是单纯的猎奇视角。</p>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="#videos">更多视频条目</a>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="cover">
+            <svg viewBox="0 0 800 450" role="img" aria-label="豫东冬季大棚舞台俯拍插画：蓝色棚布顶灯、红色幕布与围坐成圈的人群">
+              <rect width="800" height="450" fill="#132b21"/>
+              <ellipse cx="400" cy="430" rx="430" ry="140" fill="#20382b"/>
+              <path d="M40 250 Q400 -60 760 250" fill="none" stroke="#3f7a5b" stroke-width="12"/>
+              <path d="M90 252 Q400 10 710 252" fill="none" stroke="#4c8d6a" stroke-width="5"/>
+              <g opacity=".2" fill="#a9d6bb">
+                <rect x="150" y="80" width="20" height="180"/>
+                <rect x="260" y="46" width="20" height="214"/>
+                <rect x="370" y="30" width="20" height="230"/>
+                <rect x="480" y="46" width="20" height="214"/>
+                <rect x="590" y="80" width="20" height="180"/>
+              </g>
+              <rect x="250" y="190" width="300" height="140" rx="8" fill="#963a3a"/>
+              <path d="M250 190 L550 190 L550 208 Q400 232 250 208 Z" fill="#b74a4a"/>
+              <rect x="380" y="150" width="40" height="18" rx="5" fill="#f2c46a"/>
+              <circle cx="400" cy="160" r="34" fill="#f6d79a" opacity=".24"/>
+              <path d="M400 190 L300 340 L500 340 Z" fill="#f6d79a" opacity=".22"/>
+              <g fill="#0f2018">
+                <circle cx="400" cy="285" r="16"/>
+                <path d="M384 302 h32 l10 46 h-52 z"/>
+              </g>
+              <g fill="#0d1c14">
+                <circle cx="150" cy="352" r="20"/><rect x="-6" y="20" width="44" height="56" rx="14" transform="translate(128,332)"/>
+                <circle cx="640" cy="352" r="20"/><rect x="-6" y="20" width="44" height="56" rx="14" transform="translate(618,332)"/>
+                <circle cx="230" cy="382" r="18"/><rect x="-6" y="20" width="40" height="48" rx="13" transform="translate(212,364)"/>
+                <circle cx="570" cy="382" r="18"/><rect x="-6" y="20" width="40" height="48" rx="13" transform="translate(552,364)"/>
+              </g>
+              <g fill="#7a5b34" opacity=".85">
+                <rect x="120" y="404" width="130" height="9" rx="3"/>
+                <rect x="550" y="404" width="130" height="9" rx="3"/>
+              </g>
+              <circle cx="710" cy="120" r="14" fill="#f3cd7c"/>
+              <circle cx="710" cy="120" r="38" fill="#f3cd7c" opacity=".14"/>
+            </svg>
+          </div>
+          <div class="focus-body">
+            <div class="tag-row">
+              <span class="tag">现场记录</span>
+              <span class="tag amber">深度观察</span>
+              <span class="tag grey">豫东</span>
+            </div>
+            <h3>一场冬夜大棚演出：从搭棚到散场，6小时的完整现场记录</h3>
+            <p>零下四度的夜里，大棚内部被两百多人的呼吸烘得温热。镜头跟拍了搭棚、调音、开场、互动与清场全过程，也记录了主办方在节目编排上主动剔除低俗桥段的选择。这条片子是我们观察农村大棚表演内容边界的一次正面样本。</p>
+            <div class="meta-row">
+              <span class="author">@麦田记录者</span>
+              <span>2026-11-26</span>
+              <span>播放 42.6万</span>
+              <span>点赞 1.8万</span>
+            </div>
+            <div class="act-row">
+              <button class="act js-like" data-count="18012">👍 <span class="num">1.8万</span></button>
+              <button class="act js-fav" data-title="一场冬夜大棚演出：从搭棚到散场，6小时的完整现场记录">♡ 收藏</button>
+              <button class="act js-share" data-title="一场冬夜大棚演出：从搭棚到散场">分享</button>
+              <button class="act js-comment">💬 评论</button>
+            </div>
+          </div>
+        </article>
+        <div class="focus-side">
+          <article class="side-item">
+            <span class="side-num">01</span>
+            <div>
+              <h4>表演尺度怎么定？三位乡村主办方的坦白</h4>
+              <p>当“热闹”和“低俗”只有一线之隔，办一场大棚演出要算清哪些账。含现场口述与节目单对照。</p>
+            </div>
+          </article>
+          <article class="side-item">
+            <span class="side-num">02</span>
+            <div>
+              <h4>从草台到大棚：乡村演出三十年的舞台变迁</h4>
+              <p>老演员讲述从露天土台到钢架棚布的变化，以及音响、灯光如何改写观众的距离感。</p>
+            </div>
+          </article>
+          <article class="side-item">
+            <span class="side-num">03</span>
+            <div>
+              <h4>观众席上的观察：谁会为一场大棚演出买票</h4>
+              <p>返乡青年、留守老人、带孩子的家长，三种观众视角下的同一场演出，评价差异明显。</p>
+            </div>
+          </article>
+          <article class="side-item">
+            <span class="side-num">04</span>
+            <div>
+              <h4>拍摄笔记：大棚里怎样保住声音与光线</h4>
+              <p>棚布反光、回声、走动人流都是难点，我们用三机位与无线麦解决了大部分问题。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S3 视频区：单列图文列表 ===== -->
+  <section class="sec alt" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">视频精选</span>
+          <h2>农村大棚表演视频精选：文字索引为主，少量重点配图</h2>
+          <p>所有条目均经过内容合规审核与原创授权核验，播放页提供高清正版片源。我们更愿意把篇幅留给文字摘要，让你先读清楚再看。</p>
+        </div>
+      </div>
+      <div class="vlist">
+
+        <article class="vitem">
+          <div>
+            <div class="tag-row">
+              <span class="tag">人物访谈</span>
+              <span class="tag grey">皖北</span>
+            </div>
+            <h4>唱了二十年的女演员：大棚舞台上的守与退</h4>
+            <p class="desc">她从十五岁跟班跑场，如今带自己的小团队。片子聊了她对“低俗段子加戏”的坚决拒绝，也聊了戏路变窄后如何靠短视频重新聚起观众。</p>
+            <div class="vmeta">
+              <span>@棚下听戏</span>
+              <span>播放 <b>28.4万</b></span>
+              <span>点赞 <b>1.1万</b></span>
+              <span>收藏 <b>9,320</b></span>
+              <span>12:48</span>
+            </div>
+          </div>
+          <div class="act-row" style="margin:0;flex-direction:column;align-items:stretch;">
+            <button class="act js-like" data-count="11046">👍 <span class="num">1.1万</span></button>
+            <button class="act js-fav" data-title="唱了二十年的女演员：大棚舞台上的守与退">♡ 收藏</button>
+          </div>
+        </article>
+
+        <article class="vitem">
+          <div>
+            <div class="tag-row">
+              <span class="tag amber">深度测评</span>
+              <span class="tag grey">苏北</span>
+            </div>
+            <h4>对比四家大棚演出团队：节目单里藏着什么</h4>
+            <p class="desc">我们收集了同一县域四支团队的节目单与票价，按节目类型、互动方式、时长结构逐项对照，看哪些桥段属于真正的“民俗表演”，哪些需要被替换。</p>
+            <div class="vmeta">
+              <span>@田野调查小组</span>
+              <span>播放 <b>19.7万</b></span>
+              <span>点赞 <b>8,640</b></span>
+              <span>收藏 <b>7,215</b></span>
+              <span>09:26</span>
+            </div>
+          </div>
+          <div class="act-row" style="margin:0;flex-direction:column;align-items:stretch;">
+            <button class="act js-like" data-count="8642">👍 <span class="num">8,640</span></button>
+            <button class="act js-fav" data-title="对比四家大棚演出团队：节目单里藏着什么">♡ 收藏</button>
+          </div>
+        </article>
+
+        <article class="vitem">
+          <div>
+            <div class="tag-row">
+              <span class="tag">创作幕后</span>
+              <span class="tag grey">鲁西南</span>
+            </div>
+            <h4>三机位实拍：大棚夜戏的低照度布光方案</h4>
+            <p class="desc">棚布会把顶灯变成巨大的柔光箱，也会带来杂色反射。这条幕后片子完整展示了白平衡锁定、机位高差与无线麦固定的实际操作。</p>
+            <div class="vmeta">
+              <span>@棚下听戏</span>
+              <span>播放 <b>15.2万</b></span>
+              <span>点赞 <b>6,480</b></span>
+              <span>收藏 <b>5,902</b></span>
+              <span>08:05</span>
+            </div>
+          </div>
+          <div class="act-row" style="margin:0;flex-direction:column;align-items:stretch;">
+            <button class="act js-like" data-count="6483">👍 <span class="num">6,480</span></button>
+            <button class="act js-fav" data-title="三机位实拍：大棚夜戏的低照度布光方案">♡ 收藏</button>
+          </div>
+        </article>
+
+        <article class="vitem">
+          <div>
+            <div class="tag-row">
+              <span class="tag">在地文化</span>
+              <span class="tag amber">攻略</span>
+            </div>
+            <h4>跟着大棚演出走一趟县域：路线、场次与踩点建议</h4>
+            <p class="desc">整理了三条适合实地记录的路线，标注了演出旺季的场次规律、当地住宿和停车情况，也提醒拍摄者不要打断观众观演。</p>
+            <div class="vmeta">
+              <span>@慢走县城</span>
+              <span>播放 <b>13.8万</b></span>
+              <span>点赞 <b>5,120</b></span>
+              <span>收藏 <b>6,704</b></span>
+              <span>14:12</span>
+            </div>
+          </div>
+          <div class="act-row" style="margin:0;flex-direction:column;align-items:stretch;">
+            <button class="act js-like" data-count="5123">👍 <span class="num">5,120</span></button>
+            <button class="act js-fav" data-title="跟着大棚演出走一趟县域：路线、场次与踩点建议">♡ 收藏</button>
+          </div>
+        </article>
+
+        <article class="vitem">
+          <div>
+            <div class="tag-row">
+              <span class="tag">情感故事</span>
+              <span class="tag grey">冀南</span>
+            </div>
+            <h4>散场之后：大棚外等着接奶奶回家的那盏车灯</h4>
+            <p class="desc">一条不长的短片，记录演出结束后二十分钟的场外。我们访谈了七位来接人的家属，他们看演出与看戏的原因并不相同。</p>
+            <div class="vmeta">
+              <span>@麦田记录者</span>
+              <span>播放 <b>11.5万</b></span>
+              <span>点赞 <b>4,870</b></span>
+              <span>收藏 <b>3,960</b></span>
+              <span>07:33</span>
+            </div>
+          </div>
+          <div class="act-row" style="margin:0;flex-direction:column;align-items:stretch;">
+            <button class="act js-like" data-count="4876">👍 <span class="num">4,870</span></button>
+            <button class="act js-fav" data-title="散场之后：大棚外等着接奶奶回家的那盏车灯">♡ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S4 专题/企划 ===== -->
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">专题企划</span>
+          <h2>三个持续更新的农村大棚表演专题</h2>
+          <p>专题由官方网站编辑部策划，创作者共同参与。每个专题下的条目都在持续追加，更新状态公开透明。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+
+        <article class="topic">
+          <span class="topic-state state-live">更新中 · 第 4 期</span>
+          <h3>大棚舞台安全观察</h3>
+          <p>聚焦棚体搭建、消防通道、观众动线与用电安全，用可核对的现场细节呈现乡村演出的安全管理现状。</p>
+          <ul>
+            <li>棚布阻燃处理与现场消防器材配置实拍</li>
+            <li>两百人场内如何安排疏散通道</li>
+            <li>移动电源与灯光线路的隐患清单</li>
+          </ul>
+        </article>
+
+        <article class="topic">
+          <span class="topic-state state-live">更新中 · 第 2 期</span>
+          <h3>表演尺度与节目单</h3>
+          <p>从节目单出发，记录主办方如何主动剔除低俗桥段、替换成民俗与歌舞节目，并讨论“热闹”与“低俗”的界线。</p>
+          <ul>
+            <li>三份被修改过的节目单原件对照</li>
+            <li>主办方与演员的沟通实录</li>
+            <li>观众对节目调整的真实反馈</li>
+          </ul>
+        </article>
+
+        <article class="topic">
+          <span class="topic-state state-soon">12月20日上线</span>
+          <h3>县域巡演地图</h3>
+          <p>把散落在各地的农村大棚表演标注进一张可检索的地图，标注场次、团队与交通方式，让记录者少走冤枉路。</p>
+          <ul>
+            <li>首批覆盖 12 个县域的巡演点位</li>
+            <li>团队属性、票价区间与场次规律</li>
+            <li>拍摄友好度与现场注意事项</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S5 创作者矩阵：双列简介 ===== -->
+  <section class="sec alt" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">创作者矩阵</span>
+          <h2>记录农村大棚表演的人：四位长期驻地创作者</h2>
+          <p>他们是这个平台最珍贵的部分。长期在场、尊重被拍摄者、愿意把镜头对准观众席以外的地方。</p>
+        </div>
+      </div>
+      <div class="auth-grid">
+
+        <article class="auth-card">
+          <div class="auth-top">
+            <div class="avatar" style="background:#1f6b4a;">麦</div>
+            <div>
+              <h3>麦田记录者</h3>
+              <span>豫东 · 现场长片</span>
+            </div>
+          </div>
+          <span class="auth-field">现场记录 / 长片剪辑</span>
+          <p>做了七年乡村影像，习惯在演出开始前两小时到场，先拍搭棚再拍人。相信大棚表演的价值不在噱头，而在那些愿意留下来看完的人。作品节奏偏慢，但信息密度高。</p>
+          <div class="auth-nums"><span>作品 <b>86</b></span><span>粉丝 <b>12.4万</b></span></div>
+        </article>
+
+        <article class="auth-card">
+          <div class="auth-top">
+            <div class="avatar" style="background:#8a6a45;">戏</div>
+            <div>
+              <h3>棚下听戏</h3>
+              <span>皖北 · 人物访谈</span>
+            </div>
+          </div>
+          <span class="auth-field">人物访谈 / 声音采集</span>
+          <p>原本是广播记者，擅长把嘈杂现场的对话收干净。她坚持每期访谈都让对方确认成片，也因此积累了乡村演员圈的信任。她说自己记录的是“台上台下两套生活”。</p>
+          <div class="auth-nums"><span>作品 <b>64</b></span><span>粉丝 <b>9.7万</b></span></div>
+        </article>
+
+        <article class="auth-card">
+          <div class="auth-top">
+            <div class="avatar" style="background:#c8862e;">野</div>
+            <div>
+              <h3>田野调查小组</h3>
+              <span>苏北 · 数据对照</span>
+            </div>
+          </div>
+          <span class="auth-field">深度测评 / 节目单研究</span>
+          <p>三个人的小队，习惯用表格说话。他们收集节目单、票价和现场照片，做横向对照，把“低俗”这类模糊评价拆解成可讨论的具体桥段。内容偏硬，但常被同行引用。</p>
+          <div class="auth-nums"><span>作品 <b>41</b></span><span>粉丝 <b>7.2万</b></span></div>
+        </article>
+
+        <article class="auth-card">
+          <div class="auth-top">
+            <div class="avatar" style="background:#3d6b7a;">慢</div>
+            <div>
+              <h3>慢走县城</h3>
+              <span>鲁西南 · 在地攻略</span>
+            </div>
+          </div>
+          <span class="auth-field">城市探索 / 拍摄攻略</span>
+          <p>骑摩托跑县域的人，镜头里常有大棚外的土路、路灯和小卖部。他把演出信息整理成可用的路线攻略，也提醒记录者守规矩、别挡观众视线。风格轻快，实用性很强。</p>
+          <div class="auth-nums"><span>作品 <b>58</b></span><span>粉丝 <b>8.1万</b></span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== M15 品牌故事 / 关键词解析（800字以上） ===== -->
+  <section class="sec" id="analyses">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">深度解析</span>
+          <h2>农村大棚表演关键词解析：从舞台形态到内容边界</h2>
+          <p>这是官方网站编辑部对关键词的完整解读，也是我们筛选内容、判断品质的基本依据。全文约千字，建议配合上面的视频条目一起阅读。</p>
+        </div>
+      </div>
+      <div class="story-grid">
+        <div class="story-figure">
+          <svg viewBox="0 0 560 480" role="img" aria-label="农村大棚表演结构示意图：棚布、舞台、观众区与摊贩区四层关系的手绘插画">
+            <rect width="560" height="480" fill="#eef5ef"/>
+            <path d="M20 260 Q280 20 540 260" fill="none" stroke="#1f6b4a" stroke-width="9"/>
+            <path d="M60 262 Q280 60 500 262" fill="none" stroke="#4f8f6c" stroke-width="4"/>
+            <g stroke="#9dc4ab" stroke-width="2" opacity=".8">
+              <line x1="120" y1="222" x2="120" y2="300"/>
+              <line x1="200" y1="180" x2="200" y2="300"/>
+              <line x1="280" y1="160" x2="280" y2="300"/>
+              <line x1="360" y1="180" x2="360" y2="300"/>
+              <line x1="440" y1="222" x2="440" y2="300"/>
+            </g>
+            <rect x="0" y="300" width="560" height="180" fill="#e3d5bf"/>
+            <rect x="180" y="196" width="200" height="104" rx="5" fill="#963a3a"/>
+            <path d="M180 196 L380 196 L380 210 Q280 226 180 210 Z" fill="#b74a4a"/>
+            <circle cx="280" cy="166" r="12" fill="#f2c46a"/>
+            <path d="M280 196 L210 300 L350 300 Z" fill="#f6d79a" opacity=".45"/>
+            <g fill="#1a2c22">
+              <circle cx="280" cy="248" r="9"/>
+              <path d="M271 258 h18 l5 30 h-28 z"/>
+            </g>
+            <g fill="#4f8f6c">
+              <circle cx="100" cy="330" r="12"/><rect x="88" y="342" width="24" height="30" rx="8"/>
+              <circle cx="465" cy="330" r="12"/><rect x="453" y="342" width="24" height="30" rx="8"/>
+            </g>
+            <g fill="none" stroke="#8a6a45" stroke-width="2">
+              <rect x="40" y="380" width="110" height="56" rx="6" fill="#f3ece1"/>
+              <rect x="410" y="380" width="110" height="56" rx="6" fill="#f3ece1"/>
+            </g>
+            <g fill="#6b8f78" font-size="13" font-family="sans-serif">
+              <text x="58" y="412">摊贩区</text>
+              <text x="428" y="412">摊贩区</text>
+              <text x="250" y="340" fill="#4d5a53">观众区</text>
+            </g>
+          </svg>
+        </div>
+        <div class="story-txt">
+          <h3>一、舞台形态：棚布之下是被重新组织的乡村公共空间</h3>
+          <p>农村大棚表演最直观的特征是“棚”。钢架撑起、棚布覆盖，几百平方米的空间在半天内被搭起来，又在散场后几小时内拆掉。它不像固定剧场那样有明确的出入口与座位号，观众自带小板凳，坐得近的人几乎能看清演员脸上的粉底。这种临时性带来很强的亲近感，也带来安全隐患：棚布材质、线路走法、疏散宽度都要靠主办方现场判断。乡野映画在记录时会把这三项单独拍出来，因为观众看不到的部分，恰恰决定了这场演出能不能办得长久。对平台来说，高清记录不是为了放大土味，而是让这些细节被看见、被比较、被改进。</p>
+          <h3>二、表演尺度：低俗不是风格，而是可以拆解的具体桥段</h3>
+          <p>“农村最大但低俗的大棚表演”这个说法里，两个词其实常常被混在一起用。“最大”说的是规模，观众多、场次密、团队大；“低俗”说的是内容，是某些把冒犯当笑点的段子、某些把身体当噱头的互动。把两者绑在一起，容易让人误以为规模必然带来低俗。我们在实际调研中看到的恰恰相反：办得越大、越稳定的团队，越在意节目单，因为一旦出事就再也办不下去。所以平台的内容方向很明确——不回避现场存在的问题，也不把整类演出污名化。我们更愿意用一个可核对的框架来讨论：节目单里有哪些桥段、观众反应如何、主办方是否做了替换、演员是否拥有拒绝加戏的空间。这些具体问题，比一个笼统的形容词更有讨论价值，也正是农村大棚表演内容生态能否走向品质化的关键。</p>
+          <h3>三、影像价值：为什么值得被认真记录</h3>
+          <p>很多年后，人们回看这段时期，大概率会好奇乡村夜晚到底发生过什么。大棚表演提供了一个罕见的观察窗口：它同时容纳了民间戏曲、流行歌舞、方言脱口秀和生意经，演员与观众之间没有明显的距离，主持人的一句玩笑就能让整个棚子笑起来。这种真实的现场感，是任何演播室都复刻不出来的。乡野映画的定位是持续运营的内容平台，而非一次性的话题制造者。我们要求创作者在拍摄前取得同意，在成片中保护未成年人与不便出镜者，也鼓励把镜头分一部分给观众席、场外摊贩和散场后的路。我们相信，正版、原创、高清的乡村影像，长期来看会形成公共价值：它既是地方文化档案，也是后来者判断“什么叫合适的热闹”的参照。</p>
+          <div class="keyword-note">
+            <b>编辑部说明：</b>本文涉及的所有现场描述均来自已授权的拍摄素材与受访者口述，不针对任何具体团队或个人。平台对农村大棚表演类内容执行统一审核标准，涉及低俗桥段、危险性表演与侵犯隐私的片段一律不予上线。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S6 用户评价：双列短评 + 评分摘要 ===== -->
+  <section class="sec earth" id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">用户口碑</span>
+          <h2>观众怎么看这些农村大棚表演影像</h2>
+          <p>来自站内评论区与线下观影会的真实反馈，评分维度包含记录真实性、信息完整度与观看舒适度。</p>
+        </div>
+        <div class="meta-row" style="margin:0;">
+          <span class="stars">★★★★☆</span>
+          <span>综合 4.6 / 5 · 1,284 条评价</span>
+        </div>
+      </div>
+      <div class="cmt-grid">
+
+        <article class="cmt">
+          <div class="cmt-head">
+            <span class="mini" style="background:#1f6b4a;">林</span>
+            <b>林间有风</b><small>3 天前</small>
+          </div>
+          <p>看完那条冬夜长片，最打动我的是散场后扫地的镜头。以前只在短视频里刷到夸张片段，这次才知道一场演出背后有多少琐碎工作。<span class="stars">★★★★★</span></p>
+        </article>
+
+        <article class="cmt amber">
+          <div class="cmt-head">
+            <span class="mini" style="background:#c8862e;">老</span>
+            <b>老周在县城</b><small>5 天前</small>
+          </div>
+          <p>节目单对照那期很实在，把问题拆开讲，比一句“低俗”有用多了。希望多做一些票价和场次的横向比较，我下次回乡想自己去看看。</p>
+        </article>
+
+        <article class="cmt">
+          <div class="cmt-head">
+            <span class="mini" style="background:#3d6b7a;">阿</span>
+            <b>阿蕨</b><small>1 周前</small>
+          </div>
+          <p>画面很稳，声音也干净，能听清演员的方言唱腔，这一点太难得。唯一想提的是有的片子时长偏长，可以再剪一个十分钟版本。<span class="stars">★★★★☆</span></p>
+        </article>
+
+        <article class="cmt earth">
+          <div class="cmt-head">
+            <span class="mini" style="background:#8a6a45;">南</span>
+            <b>南方种菜人</b><small>1 周前</small>
+          </div>
+          <p>我就是做这种棚的，看到安全观察那期很有共鸣。棚布阻燃真的不是小事，希望主办方都能看到这些内容，别再图便宜。</p>
+        </article>
+
+        <article class="cmt">
+          <div class="cmt-head">
+            <span class="mini" style="background:#5c7d63;">沈</span>
+            <b>沈同学</b><small>2 周前</small>
+          </div>
+          <p>布光那期对新手很友好，步骤清楚，我照着调了白平衡，夜戏成片好了一大截。收藏夹里已经存了三条。<span class="stars">★★★★★</span></p>
+        </article>
+
+        <article class="cmt amber">
+          <div class="cmt-head">
+            <span class="mini" style="background:#a76b2e;">麦</span>
+            <b>麦子黄了</b><small>2 周前</small>
+          </div>
+          <p>有一点建议：评论区可以按地域分组，我想找本地团队的内容有点费劲。整体内容品质不错，看得出是认真在做，不是蹭热度。</p>
+        </article>
+
+        <article class="cmt">
+          <div class="cmt-head">
+            <span class="mini" style="background:#1f6b4a;">路</span>
+            <b>路灯下的猫</b><small>3 周前</small>
+          </div>
+          <p>喜欢这种克制的记录方式。没有猎奇配乐，没有故意放大冲突，看完反而愿意去现场坐一会儿。<span class="stars">★★★★☆</span></p>
+        </article>
+
+        <article class="cmt earth">
+          <div class="cmt-head">
+            <span class="mini" style="background:#7a5b34;">安</span>
+            <b>安静的观众</b><small>3 周前</small>
+          </div>
+          <p>关于未成年人保护那段说明写得很清楚，作为家长我是认可的。也希望能标注哪些片子里有高音量段落，家里老人看要注意。</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S7 辅助区：企业动态 + FAQ ===== -->
+  <section class="sec alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">企业动态</span>
+          <h2>官方网站近期动态与内容更新</h2>
+          <p>平台运营、内容审核与创作者计划的进展，按时间倒序公开，便于社区监督。</p>
+        </div>
+      </div>
+      <div class="news-list">
+        <div class="news-item">
+          <time>2026-11-28</time>
+          <div>
+            <h4>“大棚舞台安全观察”系列第 4 期上线</h4>
+            <p>本期走进三个县域的六场演出，完成棚体结构与消防器材的对照记录，全部素材已通过原创授权核验。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time>2026-11-20</time>
+          <div>
+            <h4>创作者激励计划第 3 季开放报名</h4>
+            <p>面向长期记录乡村演出的创作者，提供拍摄补贴与剪辑指导，报名截至 12 月 20 日，评审标准与名额已同步公开。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time>2026-11-11</time>
+          <div>
+            <h4>内容审核细则更新：新增未成年人出镜条款</h4>
+            <p>涉及未成年人的农村大棚表演现场素材需取得监护人书面同意，面部需做保护处理，细则已在帮助中心公示。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time>2026-10-30</time>
+          <div>
+            <h4>正版高清片源库完成一次扩容</h4>
+            <p>新增 320 条已授权现场影像，支持更高码率播放，下载功能仅对签署授权的创作者开放。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">常见问题</span>
+          <h2>关于农村大棚表演内容的常见问题</h2>
+          <p>如果你也想记录或观看这类内容，先看看这些说明。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>平台为什么只记录合规的农村大棚表演内容？</summary>
+          <div class="ans">我们把这类影像当作乡村文化的长期档案来做，而不是一次性话题。涉及低俗桥段、危险性表演或侵犯隐私的片段一律不上线，这样既能保护被拍摄者，也能让内容在几年后依然值得回看。</div>
+        </details>
+        <details class="faq">
+          <summary>“低俗”的判断标准是什么，会不会一刀切？</summary>
+          <div class="ans">我们有公开的桥段清单式标准：是否以身体冒犯取乐、是否涉及未成年人、是否强迫观众参与、是否含危险动作。判断以具体桥段为单位，而不是给整类演出贴标签，创作者可以在投稿前对照清单自查。</div>
+        </details>
+        <details class="faq">
+          <summary>去现场拍摄需要注意什么？</summary>
+          <div class="ans">先征得主办方同意，不阻挡观众视线，不闯入表演区，不强行采访。夜间棚内光线复杂，建议提前到场；散场时人流集中，器材收好再走。更多细节可参考“慢走县城”的拍摄攻略。</div>
+        </details>
+        <details class="faq">
+          <summary>投稿需要怎样的授权材料？</summary>
+          <div class="ans">需要主办方或演员的书面授权，涉及未成年人还需监护人同意。授权材料经核验后，作品会进入正版片源库，创作者可保留署名与分成权益。</div>
+        </details>
+        <details class="faq">
+          <summary>视频可以下载吗？</summary>
+          <div class="ans">部分已授权内容开放下载，仅对签署授权的创作者与机构开放，普通用户可在线高清观看。我们希望通过正版授权保障演出团队与拍摄者的权益。</div>
+        </details>
+        <details class="faq">
+          <summary>如何参与创作者激励计划？</summary>
+          <div class="ans">第 3 季报名截至 12 月 20 日，需要在站内提交近半年内三条农村大棚表演相关作品，并附上拍摄说明。评审关注在场时间、记录完整度与内容合规性。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S7 联系/投稿 ===== -->
+  <section class="sec alt" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>你手上有值得被看见的大棚现场</h2>
+          <p>无论是一场秩序井然的乡村演出，还是一段需要被认真讨论的现场问题，都欢迎投稿。我们提供剪辑指导与原创授权服务，让真实、温暖的记录被更多人看到。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" data-open="submitModal">立即投稿</button>
+          <button class="btn btn-outline" data-open="contactModal">联系我们</button>
+          <button class="btn btn-outline js-share" data-title="乡野映画 · 农村大棚表演影像记录">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== S8 页脚 ===== -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg width="40" height="40" viewBox="0 0 64 64" role="img" aria-label="乡野映画页脚品牌标识">
+            <rect width="64" height="64" rx="14" fill="#1f6b4a"/>
+            <path d="M12 46 L32 16 L52 46 Z" fill="#c9e6b8"/>
+            <circle cx="32" cy="39" r="5.4" fill="#1f6b4a"/>
+            <rect x="12" y="46" width="40" height="4" rx="2" fill="#c8862e"/>
+          </svg>
+          <div>
+            <strong>乡野映画</strong>
+            <span>官方网站 · 农村大棚表演影像记录</span>
+          </div>
+        </div>
+        <p>专注乡村演出与在地生活的原创视频平台，坚持正版、高清、真实的记录标准，持续运营乡村内容生态。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#videos">视频精选</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#analyses">关键词解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#comments">用户口碑</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#analyses">品牌故事</a></li>
+          <li><a href="#" data-open="contactModal">联系编辑部</a></li>
+          <li><a href="#" data-open="submitModal">原创授权</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 乡野映画 官方网站 版权所有 · 持续运营中</span>
+      <span>备案号：乡影备 2026-0318 号 · 内容合规审核公示</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<!-- 弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="submitTitle">创作者投稿</h3>
+    <p>请简要填写作品信息，编辑部会在 5 个工作日内回复。提交即表示你同意内容用于正版片源库展示。</p>
+    <div class="field"><label for="subName">作品名称</label><input id="subName" type="text" placeholder="例如：某县冬夜大棚演出实录"></div>
+    <div class="field"><label for="subContact">联系方式</label><input id="subContact" type="text" placeholder="邮箱或常用社交账号"></div>
+    <div class="field"><label for="subNote">一句话说明</label><textarea id="subNote" rows="3" placeholder="拍摄地点、场次时间、是否已取得授权"></textarea></div>
+    <div class="share-row">
+      <button class="btn btn-primary" id="submitOk">提交投稿</button>
+      <button class="btn btn-ghost" data-close>稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="contactTitle">联系我们</h3>
+    <p>乡野映画官方网站编辑部 · 内容合作与授权咨询</p>
+    <div class="field"><label for="cName">你的称呼</label><input id="cName" type="text" placeholder="怎么称呼你"></div>
+    <div class="field"><label for="cMsg">留言内容</label><textarea id="cMsg" rows="3" placeholder="合作方向、授权需求或问题反馈"></textarea></div>
+    <div class="share-row">
+      <button class="btn btn-primary" id="contactOk">发送留言</button>
+      <button class="btn btn-ghost" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="shareTitle">分享这条内容</h3>
+    <p id="shareDesc">把农村大棚表演的真实记录分享给更多人，一起关注乡村舞台的品质与分寸。</p>
+    <div class="share-row">
+      <button class="btn btn-primary" id="copyLink">复制页面链接</button>
+      <button class="btn btn-ghost" data-close>选择其他方式</button>
+    </div>
+    <div class="share-row" style="font-size:13px;color:#4d5a53;">
+      <span>微信 / 微博 / QQ 等平台分享入口将在客户端内提供，页面端支持复制链接。</span>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="commentTitle">写下你的评论</h3>
+    <p>理性讨论，尊重现场的每一位参与者。涉及具体团队与个人的内容请避免人身攻击。</p>
+    <div class="field"><label for="cmtText">评论内容</label><textarea id="cmtText" rows="4" placeholder="说说你看完农村大棚表演影像后的感受"></textarea></div>
+    <div class="share-row">
+      <button class="btn btn-primary" id="cmtOk">发布评论</button>
+      <button class="btn btn-ghost" data-close>取消</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  if(burger && mobileNav){
+    burger.addEventListener('click', function(){
+      var on = mobileNav.classList.toggle('on');
+      burger.setAttribute('aria-expanded', on ? 'true' : 'false');
+    });
+    mobileNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mobileNav.classList.remove('on');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ---------- 搜索前端反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchFb = document.getElementById('searchFeedback');
+  var index = [
+    '农村大棚表演 · 冬夜现场完整记录',
+    '大棚演出节目单对照测评',
+    '大棚舞台安全观察 第4期',
+    '乡村女演员守与退 人物访谈',
+    '大棚夜戏低照度布光方案',
+    '县域巡演路线与踩点攻略',
+    '散场之后 · 场外纪实短片'
+  ];
+  function runSearch(){
+    if(!searchInput || !searchFb) return;
+    var q = searchInput.value.trim();
+    if(!q){ searchFb.classList.remove('on'); return; }
+    var hits = index.filter(function(t){ return t.indexOf(q) > -1; });
+    if(!hits.length){
+      hits = index.filter(function(t){ return t.indexOf(q.slice(0,2)) > -1; });
+    }
+    if(hits.length){
+      searchFb.innerHTML = '为你找到 <strong>' + hits.length + '</strong> 条相关内容：<br>' +
+        hits.slice(0,3).map(function(t){ return '· ' + t; }).join('<br>');
+    }else{
+      searchFb.innerHTML = '暂未找到与「<strong>' + q.replace(/[<>]/g,'') + '</strong>」直接相关的内容，可尝试“大棚”“节目单”“布光”等关键词。';
+    }
+    searchFb.classList.add('on');
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', runSearch);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+    });
+    document.addEventListener('click', function(e){
+      if(!e.target.closest('.search-box')) searchFb.classList.remove('on');
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('on'); }, 2200);
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var numEl = btn.querySelector('.num');
+      var liked = btn.dataset.liked === '1';
+      var val = liked ? base : base + 1;
+      btn.dataset.liked = liked ? '0' : '1';
+      btn.classList.toggle('on', !liked);
+      if(numEl){
+        numEl.textContent = val >= 10000 ? (val/10000).toFixed(1) + '万' : val.toLocaleString('zh-CN');
+      }
+      showToast(liked ? '已取消点赞' : '感谢支持，已点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.js-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var heart = btn.textContent.indexOf('♥') > -1;
+      btn.innerHTML = on ? '♥ 已收藏' : '♡ 收藏';
+      showToast(on ? '已加入收藏：' + (btn.dataset.title || '该内容') : '已取消收藏');
+    });
+  });
+
+  /* ---------- 弹窗控制 ---------- */
+  var openers = document.querySelectorAll('[data-open]');
+  var masks = document.querySelectorAll('.modal-mask');
+  function closeAll(){
+    masks.forEach(function(m){ m.classList.remove('on'); });
+  }
+  openers.forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      var id = el.getAttribute('data-open');
+      var target = document.getElementById(id);
+      if(target){
+        closeAll();
+        target.classList.add('on');
+      }
+    });
+  });
+  masks.forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeAll();
+      if(e.target.closest('[data-close]')) closeAll();
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAll();
+  });
+
+  /* ---------- 分享 / 复制链接 ---------- */
+  var shareDesc = document.getElementById('shareDesc');
+  document.querySelectorAll('.js-share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(shareDesc && btn.dataset.title){
+        shareDesc.textContent = '正在分享：' + btn.dataset.title + '。复制链接后可发送到微信、微博或 QQ。';
+      }
+      closeAll();
+      var m = document.getElementById('shareModal');
+      if(m) m.classList.add('on');
+    });
+  });
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var link = location.href;
+      function done(){
+        showToast('链接已复制，可粘贴分享给朋友');
+        closeAll();
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ fallback(); });
+      }else{ fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动复制页面链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* ---------- 评论弹窗 ---------- */
+  document.querySelectorAll('.js-comment').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      closeAll();
+      var m = document.getElementById('commentModal');
+      if(m) m.classList.add('on');
+    });
+  });
+  var cmtOk = document.getElementById('cmtOk');
+  if(cmtOk){
+    cmtOk.addEventListener('click', function(){
+      var t = document.getElementById('cmtText');
+      if(!t || !t.value.trim()){
+        showToast('请先写下评论内容');
+        return;
+      }
+      t.value = '';
+      closeAll();
+      showToast('评论已提交，审核通过后将展示');
+    });
+  }
+
+  /* ---------- 投稿 / 联系提交 ---------- */
+  var submitOk = document.getElementById('submitOk');
+  if(submitOk){
+    submitOk.addEventListener('click', function(){
+      var n = document.getElementById('subName');
+      if(!n || !n.value.trim()){
+        showToast('请填写作品名称');
+        return;
+      }
+      n.value = '';
+      var c = document.getElementById('subContact');
+      if(c) c.value = '';
+      var no = document.getElementById('subNote');
+      if(no) no.value = '';
+      closeAll();
+      showToast('投稿已提交，编辑部将在 5 个工作日内回复');
+    });
+  }
+  var contactOk = document.getElementById('contactOk');
+  if(contactOk){
+    contactOk.addEventListener('click', function(){
+      var m = document.getElementById('cMsg');
+      if(!m || !m.value.trim()){
+        showToast('请填写留言内容');
+        return;
+      }
+      m.value = '';
+      var nm = document.getElementById('cName');
+      if(nm) nm.value = '';
+      closeAll();
+      showToast('留言已发送，感谢你的反馈');
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 520) toTop.classList.add('on');
+    else toTop.classList.remove('on');
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- 平滑锚点（预留吸顶高度） ---------- */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var href = a.getAttribute('href');
+      if(!href || href === '#') return;
+      var el = document.querySelector(href);
+      if(!el) return;
+      e.preventDefault();
+      var shell = document.querySelector('.top-shell');
+      var offset = shell ? shell.offsetHeight : 100;
+      var y = el.getBoundingClientRect().top + window.scrollY - offset - 6;
+      window.scrollTo({top: y, behavior:'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+                </html>
